@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "motion/react";
-import { Clock, MapPin, MessageCircle, Bike } from "lucide-react";
+import { MapPin, MessageCircle, Bike } from "lucide-react";
 import type { Settings } from "@/lib/types";
 import { waLink } from "@/lib/utils";
 import { PHOTO_CREDITS } from "@/lib/photo-credits";
@@ -10,7 +10,6 @@ import { BouncyTitle, Magnetic, Reveal } from "./fx";
 export function Contact({ settings, usedImages = [] }: { settings: Settings; usedImages?: string[] }) {
   const credits = PHOTO_CREDITS.filter((c) => usedImages.includes(c.image));
   const info = [
-    { icon: Clock, label: "Horário", value: settings.hours },
     { icon: MapPin, label: "Onde estamos", value: settings.address },
     { icon: Bike, label: "Entrega", value: settings.deliveryNote },
   ];
@@ -63,7 +62,7 @@ export function Contact({ settings, usedImages = [] }: { settings: Settings; use
             )}
           </div>
 
-          <div className="mt-16 grid gap-4 sm:grid-cols-3">
+          <div className="mt-16 grid gap-4 sm:grid-cols-2">
             {info.map((it, i) => (
               <Reveal key={it.label} delay={i * 0.1}>
                 <div className="h-full rounded-3xl border-[3px] border-cocoa-900 bg-cream p-6 text-left text-cocoa-800 shadow-[5px_5px_0_var(--color-cocoa-900)]">

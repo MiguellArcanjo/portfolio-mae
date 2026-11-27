@@ -105,20 +105,7 @@ export function Hero({ settings, plateProducts }: { settings: Settings; platePro
       >
         {/* texto */}
         <div className="text-center lg:text-left">
-          <motion.span
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 1.9 }}
-            className="inline-flex items-center gap-2 rounded-full border-2 border-cocoa-700 bg-cream px-4 py-1.5 text-sm font-bold text-cocoa-700 shadow-[3px_3px_0_var(--color-cocoa-700)]"
-          >
-            <span className="relative flex h-2.5 w-2.5">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-zap opacity-75" />
-              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-zap" />
-            </span>
-            {settings.hours}
-          </motion.span>
-
-          <h1 className="mt-6 font-display leading-[0.9]">
+          <h1 className="font-display leading-[0.9]">
             <span className="block text-[clamp(4rem,13vw,9.5rem)] text-white logo-shadow">
               <BouncyTitle text={first} delay={1.9} />
             </span>
